@@ -1,0 +1,1 @@
+{"name":"Local: weighted_dijkstra","url":"d:\\DSA_Code\\Graph_Algo\\weighted_dijkstra.cpp","tests":[{"id":1771524330398,"input":"5 6\n0 1 4\n0 2 1\n2 1 2\n1 3 1\n2 3 5\n3 4 3\n0","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\DSA_Code\\Graph_Algo\\weighted_dijkstra.cpp","group":"local","local":true}
